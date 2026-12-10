@@ -1,0 +1,5 @@
+{
+  "name": "mods-locales",
+  "owner": { "name": "local" },
+  "plugins": [{ "name": "uso-semanal", "source": "./" }]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "uso-semanal",
+  "version": "0.1.0",
+  "description": "Barra sobre el cuadro de texto con el uso semanal en 7 tramos y el límite de 5 horas",
+  "types": "./types/index.d.ts"
+}
